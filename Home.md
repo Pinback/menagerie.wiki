@@ -5,3 +5,8 @@ Details I plan to gather here:
 * The details of the platforms / environments we'll be developing on.
 * The details of the targets we'll be building for.
 * The problems we'll be working on solving.
+
+Todo list:
+* Confirm Ian creates and account.
+* Figure out how to set permissions so Joe and Ian can access the project.
+* Look for some classic problems to add.
