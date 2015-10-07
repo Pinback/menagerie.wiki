@@ -7,9 +7,12 @@ Details I plan to gather here:
 * The problems we'll be working on solving.
 
 Todo list:
-* Confirm Ian creates and account.
+* Confirm Ian creates an account.
 * Figure out how to set permissions so Joe and Ian can access the project.
 * Look for some classic problems to add.
 
 Educational resources I have access to:
 * The git book in dead tree form.
+
+Project List:
+* Corpus creator.
