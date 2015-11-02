@@ -15,5 +15,21 @@ Todo list:
 Educational resources I have access to:
 * The git book in dead tree form.
 
+Capabilities
+* What is there to talk to?
+* What APIs and encoding schemes make sense in your environment?
+
+Dependencies
+* Interpreter?
+* Virtual machine?
+* C libraries?
+* Header files?
+* BSD sockets?
+    Phone analogy.
+* Process control?
+    Threading model?
+    State machine for start, stop, pause, checkpoint, etc.
+* Shell?
+
 Project List:
 * Corpus creator.
